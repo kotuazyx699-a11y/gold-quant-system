@@ -1,9 +1,9 @@
 {
-  "wins": 1,
+  "wins": 2,
   "losses": 0,
-  "closed_trades": 1,
-  "open_trades": 1,
-  "net_live_pnl": 10.18,
+  "closed_trades": 2,
+  "open_trades": 0,
+  "net_live_pnl": 21.43,
   "live_win_rate": 100.0,
   "recent_trades": [
     {
@@ -15,8 +15,9 @@
       "tp": 3589.71,
       "lot_size": 0.01,
       "risk_usd": 10.0,
-      "status": "OPEN",
-      "pnl": 0.0
+      "status": "WIN",
+      "pnl": 11.25,
+      "closed_at_th": "03/12 10:10"
     },
     {
       "opened_at_th": "25/11 15:24",
