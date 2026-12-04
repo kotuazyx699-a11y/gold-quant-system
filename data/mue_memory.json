@@ -1,46 +1,46 @@
 {
-  "generation": 23,
-  "last_evolved_at": "2026-12-03 10:10:32",
+  "generation": 24,
+  "last_evolved_at": "2026-12-04 11:09:07",
   "genes": {
     "D_SHAPED": {
       "mode": "VALLEY_MIGRATION",
-      "sl_points": 688,
+      "sl_points": 699,
       "tp_points": 550,
       "tol_points": 150,
       "obi_min": 0.18,
       "generation": 13,
       "fitness": 0.2,
-      "rule_th": "MUE-X Gen#13: VALLEY_MIGRATION | Dynamic ATR SL (~688 จุด) / TP >= 550 จุด (±150 จุด + OBI >= 0.18)"
+      "rule_th": "MUE-X Gen#13: VALLEY_MIGRATION | Dynamic ATR SL (~699 จุด) / TP >= 550 จุด (±150 จุด + OBI >= 0.18)"
     },
     "B_SHAPED": {
       "mode": "POC_PULLBACK",
-      "sl_points": 694,
+      "sl_points": 679,
       "tp_points": 750,
       "tol_points": 220,
       "obi_min": 0.18,
       "generation": 13,
       "fitness": 0.41,
-      "rule_th": "MUE-X Gen#13: POC_PULLBACK | Dynamic ATR SL (~694 จุด) / TP >= 750 จุด (±220 จุด + OBI >= 0.18)"
+      "rule_th": "MUE-X Gen#13: POC_PULLBACK | Dynamic ATR SL (~679 จุด) / TP >= 750 จุด (±220 จุด + OBI >= 0.18)"
     },
     "P_SHAPED": {
       "mode": "MEAN_REVERSION",
-      "sl_points": 673,
+      "sl_points": 696,
       "tp_points": 550,
       "tol_points": 150,
       "obi_min": 0.18,
       "generation": 3,
-      "fitness": 0.83,
-      "rule_th": "MUE-X Gen#3: MEAN_REVERSION | Dynamic ATR SL (~673 จุด) / TP >= 550 จุด (±150 จุด + OBI >= 0.18)"
+      "fitness": 0.88,
+      "rule_th": "MUE-X Gen#3: MEAN_REVERSION | Dynamic ATR SL (~696 จุด) / TP >= 550 จุด (±150 จุด + OBI >= 0.18)"
     },
     "DOUBLE_ZONE": {
       "mode": "POC_PULLBACK",
-      "sl_points": 729,
+      "sl_points": 730,
       "tp_points": 750,
       "tol_points": 220,
       "obi_min": 0.18,
       "generation": 2,
-      "fitness": 0.43,
-      "rule_th": "MUE-X Gen#2: POC_PULLBACK | Dynamic ATR SL (~729 จุด) / TP >= 750 จุด (±220 จุด + OBI >= 0.18)"
+      "fitness": 0.46,
+      "rule_th": "MUE-X Gen#2: POC_PULLBACK | Dynamic ATR SL (~730 จุด) / TP >= 750 จุด (±220 จุด + OBI >= 0.18)"
     }
   }
 }
