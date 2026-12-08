@@ -1,4 +1,13 @@
 {
-  "status": "NONE",
-  "last_update_th": "07/12 23:27"
+  "opened_at_th": "07/12 23:27",
+  "factor": "EMA21_RETEST",
+  "direction": "LONG",
+  "entry": 3763.23,
+  "sl": 3741.94,
+  "tp": 3810.08,
+  "lot_size": 0.01,
+  "risk_usd": 10.0,
+  "status": "OPEN",
+  "pnl": 0.0,
+  "last_update_th": "08/12 12:17"
 }
