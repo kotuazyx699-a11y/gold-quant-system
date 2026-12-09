@@ -2,10 +2,22 @@
   "wins": 3,
   "losses": 1,
   "closed_trades": 4,
-  "open_trades": 0,
+  "open_trades": 1,
   "net_live_pnl": 23.68,
   "live_win_rate": 75.0,
   "recent_trades": [
+    {
+      "opened_at_th": "09/12 21:53",
+      "factor": "P_SHAPED (MEAN_R)",
+      "direction": "SHORT",
+      "entry": 3796.94,
+      "sl": 3803.47,
+      "tp": 3788.78,
+      "lot_size": 0.02,
+      "risk_usd": 10.0,
+      "status": "OPEN",
+      "pnl": 0.0
+    },
     {
       "opened_at_th": "08/12 23:57",
       "factor": "D_SHAPED (VALLEY)",
