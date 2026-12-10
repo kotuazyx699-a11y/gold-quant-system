@@ -1,13 +1,13 @@
 {
-  "opened_at_th": "07/12 23:27",
-  "factor": "EMA21_RETEST",
-  "direction": "LONG",
-  "entry": 3763.23,
-  "sl": 3741.94,
-  "tp": 3810.08,
-  "lot_size": 0.01,
+  "opened_at_th": "09/12 21:53",
+  "factor": "P_SHAPED (MEAN_R)",
+  "direction": "SHORT",
+  "entry": 3796.94,
+  "sl": 3803.47,
+  "tp": 3788.78,
+  "lot_size": 0.02,
   "risk_usd": 10.0,
   "status": "OPEN",
   "pnl": 0.0,
-  "last_update_th": "09/12 21:53"
+  "last_update_th": "10/12 12:21"
 }
