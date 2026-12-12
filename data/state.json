@@ -1,6 +1,6 @@
 {
   "version": "14.1",
-  "updated_at": "2026-12-11T17:53:52.694577+07:00",
+  "updated_at": "2026-12-12T10:49:40.063095+07:00",
   "order_flow": {
     "source": "Binance XAUUSDT Perp L2",
     "mid_price": 3728.87,
@@ -28,16 +28,16 @@
     "sc_lot": 0.01,
     "tr_lot": 0.01,
     "spread_usd": 0.66,
-    "weekend_closed": false,
+    "weekend_closed": true,
     "daily_net_r": 0.0,
     "daily_loss_pause": false,
     "cooldown_rem_min": 0,
     "cooldown_pause": false,
     "news_pause": false,
     "spread_pause": false,
-    "can_scalp": true,
-    "can_trend": true,
-    "status": "ACTIVE_READY"
+    "can_scalp": false,
+    "can_trend": false,
+    "status": "PAUSED: WEEKEND_MARKET_CLOSED (ปิดเสาร์ 05:00 น. – เปิดจันทร์ 06:00 น.)"
   },
   "mue_evolution": {
     "generation": 35,
@@ -119,7 +119,7 @@
       "tp_dist": 41.18,
       "rr": 2.2,
       "has_edge": true,
-      "in_killzone": true,
+      "in_killzone": false,
       "session_name": "ACTIVE SESSION",
       "lot_size": 0.01,
       "risk_usd": 10.0
@@ -238,7 +238,7 @@
       "shape": "DOUBLE_ZONE",
       "mode": "POC_PULLBACK",
       "generation": 3,
-      "shape_active": true,
+      "shape_active": false,
       "direction": "LONG",
       "bias": "DOUBLE_ZONE POC PULLBACK BUY (รอย่อฐาน Session POC $3723.67 + OBI)",
       "entry": 3723.67,
