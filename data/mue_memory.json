@@ -1,46 +1,46 @@
 {
-  "generation": 36,
-  "last_evolved_at": "2026-12-14 18:14:06",
+  "generation": 37,
+  "last_evolved_at": "2026-12-15 15:39:32",
   "genes": {
     "D_SHAPED": {
-      "mode": "VALLEY_MIGRATION",
-      "sl_points": 727,
+      "mode": "POC_PULLBACK",
+      "sl_points": 771,
       "tp_points": 550,
       "tol_points": 150,
       "obi_min": 0.18,
-      "generation": 15,
+      "generation": 16,
       "fitness": 0.2,
-      "rule_th": "MUE-X Gen#15: VALLEY_MIGRATION | Dynamic ATR SL (~727 จุด) / TP >= 550 จุด (±150 จุด + OBI >= 0.18)"
+      "rule_th": "MUE-X Gen#16: POC_PULLBACK | Dynamic ATR SL (~771 จุด) / TP >= 550 จุด (±150 จุด + OBI >= 0.18)"
     },
     "B_SHAPED": {
       "mode": "MEAN_REVERSION",
-      "sl_points": 754,
+      "sl_points": 759,
       "tp_points": 550,
       "tol_points": 150,
       "obi_min": 0.18,
       "generation": 16,
       "fitness": 0.5,
-      "rule_th": "MUE-X Gen#16: MEAN_REVERSION | Dynamic ATR SL (~754 จุด) / TP >= 550 จุด (±150 จุด + OBI >= 0.18)"
+      "rule_th": "MUE-X Gen#16: MEAN_REVERSION | Dynamic ATR SL (~759 จุด) / TP >= 550 จุด (±150 จุด + OBI >= 0.18)"
     },
     "P_SHAPED": {
       "mode": "MEAN_REVERSION",
-      "sl_points": 702,
+      "sl_points": 726,
       "tp_points": 550,
       "tol_points": 150,
       "obi_min": 0.18,
       "generation": 3,
       "fitness": 0.9,
-      "rule_th": "MUE-X Gen#3: MEAN_REVERSION | Dynamic ATR SL (~702 จุด) / TP >= 550 จุด (±150 จุด + OBI >= 0.18)"
+      "rule_th": "MUE-X Gen#3: MEAN_REVERSION | Dynamic ATR SL (~726 จุด) / TP >= 550 จุด (±150 จุด + OBI >= 0.18)"
     },
     "DOUBLE_ZONE": {
       "mode": "POC_PULLBACK",
-      "sl_points": 747,
+      "sl_points": 750,
       "tp_points": 750,
       "tol_points": 150,
       "obi_min": 0.18,
       "generation": 4,
-      "fitness": 0.45,
-      "rule_th": "MUE-X Gen#4: POC_PULLBACK | Dynamic ATR SL (~747 จุด) / TP >= 750 จุด (±150 จุด + OBI >= 0.18)"
+      "fitness": 0.37,
+      "rule_th": "MUE-X Gen#4: POC_PULLBACK | Dynamic ATR SL (~750 จุด) / TP >= 750 จุด (±150 จุด + OBI >= 0.18)"
     }
   }
 }

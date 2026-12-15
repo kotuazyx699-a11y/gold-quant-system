@@ -1,9 +1,9 @@
 {
   "version": "14.1",
-  "updated_at": "2026-12-14T18:13:40.997587+07:00",
+  "updated_at": "2026-12-15T15:39:06.041593+07:00",
   "order_flow": {
     "source": "Binance XAUUSDT Perp L2",
-    "mid_price": 3684.36,
+    "mid_price": 3704.77,
     "obi_25bps": 0.0,
     "bid_liq_total": 0.0,
     "ask_liq_total": 0.0,
@@ -19,13 +19,13 @@
     "account_balance": 1000.0,
     "risk_pct": 1.0,
     "risk_usd": 10.0,
-    "sc_sl_usd": 6.32,
-    "sc_be_dist": 3.16,
-    "sc_tp_usd": 7.9,
-    "sc_sl_pts": 632,
-    "sc_be_pts": 316,
-    "sc_tp_pts": 790,
-    "sc_lot": 0.02,
+    "sc_sl_usd": 6.89,
+    "sc_be_dist": 3.44,
+    "sc_tp_usd": 8.61,
+    "sc_sl_pts": 689,
+    "sc_be_pts": 344,
+    "sc_tp_pts": 861,
+    "sc_lot": 0.01,
     "tr_lot": 0.01,
     "spread_usd": 0.67,
     "weekend_closed": false,
@@ -40,83 +40,83 @@
     "status": "ACTIVE_READY"
   },
   "mue_evolution": {
-    "generation": 36,
-    "last_evolved_at": "2026-12-14 18:14:06",
+    "generation": 37,
+    "last_evolved_at": "2026-12-15 15:39:32",
     "genes": {
       "D_SHAPED": {
-        "mode": "VALLEY_MIGRATION",
-        "sl_points": 727,
+        "mode": "POC_PULLBACK",
+        "sl_points": 771,
         "tp_points": 550,
         "tol_points": 150,
         "obi_min": 0.18,
-        "generation": 15,
+        "generation": 16,
         "fitness": 0.2,
-        "rule_th": "MUE-X Gen#15: VALLEY_MIGRATION | Dynamic ATR SL (~727 จุด) / TP >= 550 จุด (±150 จุด + OBI >= 0.18)"
+        "rule_th": "MUE-X Gen#16: POC_PULLBACK | Dynamic ATR SL (~771 จุด) / TP >= 550 จุด (±150 จุด + OBI >= 0.18)"
       },
       "B_SHAPED": {
         "mode": "MEAN_REVERSION",
-        "sl_points": 754,
+        "sl_points": 759,
         "tp_points": 550,
         "tol_points": 150,
         "obi_min": 0.18,
         "generation": 16,
         "fitness": 0.5,
-        "rule_th": "MUE-X Gen#16: MEAN_REVERSION | Dynamic ATR SL (~754 จุด) / TP >= 550 จุด (±150 จุด + OBI >= 0.18)"
+        "rule_th": "MUE-X Gen#16: MEAN_REVERSION | Dynamic ATR SL (~759 จุด) / TP >= 550 จุด (±150 จุด + OBI >= 0.18)"
       },
       "P_SHAPED": {
         "mode": "MEAN_REVERSION",
-        "sl_points": 702,
+        "sl_points": 726,
         "tp_points": 550,
         "tol_points": 150,
         "obi_min": 0.18,
         "generation": 3,
         "fitness": 0.9,
-        "rule_th": "MUE-X Gen#3: MEAN_REVERSION | Dynamic ATR SL (~702 จุด) / TP >= 550 จุด (±150 จุด + OBI >= 0.18)"
+        "rule_th": "MUE-X Gen#3: MEAN_REVERSION | Dynamic ATR SL (~726 จุด) / TP >= 550 จุด (±150 จุด + OBI >= 0.18)"
       },
       "DOUBLE_ZONE": {
         "mode": "POC_PULLBACK",
-        "sl_points": 747,
+        "sl_points": 750,
         "tp_points": 750,
         "tol_points": 150,
         "obi_min": 0.18,
         "generation": 4,
-        "fitness": 0.45,
-        "rule_th": "MUE-X Gen#4: POC_PULLBACK | Dynamic ATR SL (~747 จุด) / TP >= 750 จุด (±150 จุด + OBI >= 0.18)"
+        "fitness": 0.37,
+        "rule_th": "MUE-X Gen#4: POC_PULLBACK | Dynamic ATR SL (~750 จุด) / TP >= 750 จุด (±150 จุด + OBI >= 0.18)"
       }
     }
   },
   "quant": {
-    "spot_price": 3684.36,
-    "bid": 3684.02,
-    "ask": 3684.69,
+    "spot_price": 3704.77,
+    "bid": 3704.43,
+    "ask": 3705.1,
     "feed_source": "Swissquote XAU/USD Spot",
-    "dxy_price": 105.73,
-    "us10y_yield": 4.88,
-    "corr_gold_dxy_20d": 0.21,
+    "dxy_price": 105.91,
+    "us10y_yield": 4.86,
+    "corr_gold_dxy_20d": 0.33,
     "data_audit": {
       "total_bars": 5200,
       "vault_days": 54.2
     },
     "technicals": {
-      "adx14": 39.4,
-      "rsi14": 21.5,
-      "atr14": 7.02,
-      "ema21": 3697.68,
-      "h1_ema200": 3728.9,
-      "pdh": 3841.05,
-      "pdl": 3645.36
+      "adx14": 30.1,
+      "rsi14": 65.7,
+      "atr14": 7.66,
+      "ema21": 3694.97,
+      "h1_ema200": 3715.48,
+      "pdh": 3747.57,
+      "pdl": 3644.27
     },
     "setup": {
       "active_factor": "EMA21_RETEST",
-      "regime": "BEARISH TREND (ADX 39.4 | RSI 21.5)",
+      "regime": "BEARISH TREND (ADX 30.1 | RSI 65.7)",
       "direction": "SHORT",
-      "bias": "ANTI-CHASE RETEST SHORT (รอเด้งชน $3697.68)",
-      "entry": 3697.68,
-      "sl": 3710.32,
-      "be_target": 3685.04,
-      "tp": 3669.88,
-      "sl_dist": 12.64,
-      "tp_dist": 27.8,
+      "bias": "ANTI-CHASE RETEST SHORT (รอเด้งชน $3694.97)",
+      "entry": 3694.97,
+      "sl": 3708.76,
+      "be_target": 3681.18,
+      "tp": 3664.64,
+      "sl_dist": 13.79,
+      "tp_dist": 30.33,
       "rr": 2.2,
       "has_edge": true,
       "in_killzone": true,
@@ -126,223 +126,224 @@
     }
   },
   "macro": {
-    "dxy": 105.73,
-    "us10y": 4.88,
-    "gold_dxy_corr": 0.21
+    "dxy": 105.91,
+    "us10y": 4.86,
+    "gold_dxy_corr": 0.33
   },
   "scalp": {
     "anatomy": {
-      "shape": "P_SHAPED",
-      "title_th": "③ P-SHAPED (ยอดสะสมบน / Long Liquidation)",
-      "desc_th": "โวลุ่มสะสมด้านบน (POC Pos >= 64%) ตลาดพักฐานบนยอดโวลุ่ม รอ OrderFlow เลือกทาง",
-      "poc": 3712.17,
-      "vah": 3719.62,
-      "val": 3695.4,
-      "poc_pos_pct": 79.5,
-      "lower_peak": 3695.4,
-      "upper_peak": 3719.62,
-      "valley": null,
+      "shape": "DOUBLE_ZONE",
+      "title_th": "④ DOUBLE ZONE (ทรง 2 โซน / 2 ยอดโวลุ่ม)",
+      "desc_th": "Session VP 8 ชม. เกิด 2 ยอดโวลุ่มคั่นด้วย Valley — ใช้ OrderFlow ยืนยันจังหวะเด้งหรือทะลุโซน",
+      "poc": 3703.64,
+      "vah": 3709.1,
+      "val": 3676.32,
+      "poc_pos_pct": 88.6,
+      "lower_peak": 3673.59,
+      "upper_peak": 3703.64,
+      "valley": 3681.78,
       "histogram": [
         {
-          "price": 3680.49,
+          "price": 3651.73,
           "volume": 0
         },
         {
-          "price": 3682.35,
+          "price": 3654.46,
+          "volume": 1006
+        },
+        {
+          "price": 3657.19,
           "volume": 0
         },
         {
-          "price": 3684.21,
-          "volume": 80
+          "price": 3659.93,
+          "volume": 659
         },
         {
-          "price": 3686.08,
-          "volume": 1616
+          "price": 3662.66,
+          "volume": 698
         },
         {
-          "price": 3687.94,
-          "volume": 2006
-        },
-        {
-          "price": 3689.8,
+          "price": 3665.39,
           "volume": 0
         },
         {
-          "price": 3691.67,
+          "price": 3668.12,
           "volume": 0
         },
         {
-          "price": 3693.53,
+          "price": 3670.85,
+          "volume": 2520
+        },
+        {
+          "price": 3673.59,
+          "volume": 1029
+        },
+        {
+          "price": 3676.32,
+          "volume": 2242
+        },
+        {
+          "price": 3679.05,
+          "volume": 1371
+        },
+        {
+          "price": 3681.78,
           "volume": 0
         },
         {
-          "price": 3695.4,
-          "volume": 3384
-        },
-        {
-          "price": 3697.26,
-          "volume": 1186
-        },
-        {
-          "price": 3699.12,
-          "volume": 529
-        },
-        {
-          "price": 3700.99,
-          "volume": 1446
-        },
-        {
-          "price": 3702.85,
+          "price": 3684.51,
           "volume": 0
         },
         {
-          "price": 3704.71,
-          "volume": 0
+          "price": 3687.24,
+          "volume": 2747
         },
         {
-          "price": 3706.58,
-          "volume": 337
+          "price": 3689.98,
+          "volume": 820
         },
         {
-          "price": 3708.44,
-          "volume": 3269
+          "price": 3692.71,
+          "volume": 2342
         },
         {
-          "price": 3710.3,
-          "volume": 1223
+          "price": 3695.44,
+          "volume": 2400
         },
         {
-          "price": 3712.17,
-          "volume": 4952
+          "price": 3698.17,
+          "volume": 1228
         },
         {
-          "price": 3714.03,
-          "volume": 1351
+          "price": 3700.9,
+          "volume": 1059
         },
         {
-          "price": 3715.9,
-          "volume": 910
+          "price": 3703.64,
+          "volume": 3636
         },
         {
-          "price": 3717.76,
-          "volume": 981
+          "price": 3706.37,
+          "volume": 1993
         },
         {
-          "price": 3719.62,
+          "price": 3709.1,
           "volume": 0
         }
       ],
-      "rule_th": "MUE-X Gen#3: MEAN_REVERSION | Dynamic ATR SL (~702 จุด) / TP >= 550 จุด (±150 จุด + OBI >= 0.18)"
+      "rule_th": "MUE-X Gen#4: POC_PULLBACK | Dynamic ATR SL (~750 จุด) / TP >= 750 จุด (±150 จุด + OBI >= 0.18)"
     },
     "setup": {
-      "shape": "P_SHAPED",
-      "mode": "MEAN_REVERSION",
-      "generation": 3,
+      "shape": "DOUBLE_ZONE",
+      "mode": "POC_PULLBACK",
+      "generation": 4,
       "shape_active": true,
       "direction": "LONG",
-      "bias": "P_SHAPED SESSION SUPPORT BUY (ดักรับ $3682.86 + ยืนยัน OBI >= +0.18)",
-      "entry": 3682.86,
-      "sl": 3676.54,
-      "be_target": 3686.02,
-      "tp": 3690.76,
-      "sl_points": 632,
-      "be_points": 316,
-      "tp_points": 790,
+      "bias": "DOUBLE_ZONE POC PULLBACK BUY (รอย่อฐาน Session POC $3703.64 + OBI)",
+      "entry": 3703.64,
+      "sl": 3696.75,
+      "be_target": 3707.08,
+      "tp": 3712.25,
+      "sl_points": 689,
+      "be_points": 344,
+      "tp_points": 861,
       "tol_points": 150,
-      "sl_usd": 6.32,
-      "tp_usd": 7.9,
+      "sl_usd": 6.89,
+      "tp_usd": 8.61,
       "rr": 1.25,
-      "dist_usd": 1.5,
-      "dist_points": 150,
-      "lot_size": 0.02,
+      "dist_usd": 1.13,
+      "dist_points": 113,
+      "lot_size": 0.01,
       "risk_usd": 10.0,
       "obi": 0.0,
       "obi_req": 0.18
     },
     "backtest": {
-      "trades": 58,
-      "win_rate": 50.0,
-      "net_r": 3.51,
-      "expectancy_r": 0.06,
+      "trades": 59,
+      "win_rate": 46.2,
+      "net_r": 1.02,
+      "expectancy_r": 0.02,
       "max_dd_r": 4.0,
-      "sharpe": 0.61,
-      "sortino": 0.85,
+      "sharpe": 0.18,
+      "sortino": 0.25,
       "oos_trades": 20,
-      "oos_win_rate": 40.0,
-      "oos_r_pf": 0.88,
+      "oos_win_rate": 33.3,
+      "oos_r_pf": 0.62,
       "equity_curve_r": [
         0.0,
         0.0,
         0.0,
-        0.0,
         -1.0,
         -1.0,
         -1.0,
         -2.0,
-        -2.0,
+        -3.0,
+        -3.0,
+        -3.0,
         -3.0,
         -3.0,
         -4.0,
         -2.75,
-        -2.75,
-        -2.75,
-        -2.75,
-        -2.75,
-        -1.5,
-        -1.5,
-        -1.5,
-        -1.5,
-        -0.25,
+        -3.75,
+        -2.5,
+        -2.5,
+        -2.5,
+        -2.5,
+        -2.5,
+        -1.25,
         -1.25,
         -1.25,
         -1.25,
         0.0,
-        0.0,
-        0.0,
-        1.25,
-        1.25,
-        1.25,
-        2.5,
-        3.75,
-        2.75,
-        4.0,
-        4.0,
+        -1.0,
+        -2.0,
+        -0.75,
+        -0.75,
+        -0.75,
+        0.5,
+        0.5,
+        0.5,
+        1.75,
         3.0,
-        4.25,
-        4.25,
-        4.25,
-        5.74,
-        7.01,
-        7.01,
-        6.01,
-        5.01,
-        5.01,
-        5.01,
-        5.01,
-        4.01,
-        5.26,
-        5.26,
-        5.26,
-        5.26,
-        5.26,
-        4.26,
-        4.26,
-        3.26,
-        4.51,
-        3.51
+        2.0,
+        2.0,
+        2.0,
+        3.27,
+        3.27,
+        2.27,
+        1.27,
+        1.27,
+        1.27,
+        0.27,
+        1.52,
+        1.52,
+        1.52,
+        1.52,
+        1.52,
+        1.52,
+        0.52,
+        0.52,
+        -0.48,
+        0.77,
+        -0.23,
+        -0.23,
+        -0.23,
+        1.02,
+        1.02
       ],
       "anatomy_breakdown": [
         {
           "shape": "D_SHAPED",
-          "mode": "VALLEY_MIGRATION",
-          "generation": 15,
-          "sl_points": 727,
+          "mode": "POC_PULLBACK",
+          "generation": 16,
+          "sl_points": 771,
           "tp_points": 550,
           "tol_points": 150,
-          "trades": 7,
-          "win_rate": 0.0,
-          "r_pf": 0.0,
-          "net_r": -2.0,
+          "trades": 13,
+          "win_rate": 20.0,
+          "r_pf": 0.31,
+          "net_r": -2.75,
           "fitness": 0.2,
           "enabled": true
         },
@@ -350,10 +351,10 @@
           "shape": "B_SHAPED",
           "mode": "MEAN_REVERSION",
           "generation": 16,
-          "sl_points": 754,
+          "sl_points": 759,
           "tp_points": 550,
           "tol_points": 150,
-          "trades": 15,
+          "trades": 13,
           "win_rate": 50.0,
           "r_pf": 1.25,
           "net_r": 0.75,
@@ -364,10 +365,10 @@
           "shape": "P_SHAPED",
           "mode": "MEAN_REVERSION",
           "generation": 3,
-          "sl_points": 702,
+          "sl_points": 726,
           "tp_points": 550,
           "tol_points": 150,
-          "trades": 11,
+          "trades": 9,
           "win_rate": 80.0,
           "r_pf": 5.0,
           "net_r": 4.0,
@@ -378,14 +379,14 @@
           "shape": "DOUBLE_ZONE",
           "mode": "POC_PULLBACK",
           "generation": 4,
-          "sl_points": 747,
+          "sl_points": 750,
           "tp_points": 750,
           "tol_points": 150,
-          "trades": 25,
-          "win_rate": 46.2,
-          "r_pf": 1.11,
-          "net_r": 0.76,
-          "fitness": 0.45,
+          "trades": 24,
+          "win_rate": 40.0,
+          "r_pf": 0.84,
+          "net_r": -0.98,
+          "fitness": 0.37,
           "enabled": true
         }
       ],
@@ -396,23 +397,11 @@
           "tp_points": 550,
           "tol_points": 150,
           "wick_mode": "OBI>=0.18 (3s)",
-          "trades": 11,
+          "trades": 9,
           "win_rate": 80.0,
           "r_profit_factor": 5.0,
           "oos_r_pf": 4.4,
           "net_r": 4.0
-        },
-        {
-          "shape": "DOUBLE_ZONE",
-          "mode": "POC_PULLBACK",
-          "tp_points": 750,
-          "tol_points": 150,
-          "wick_mode": "OBI>=0.18 (3s)",
-          "trades": 25,
-          "win_rate": 46.2,
-          "r_profit_factor": 1.11,
-          "oos_r_pf": 0.98,
-          "net_r": 0.76
         },
         {
           "shape": "B_SHAPED",
@@ -420,23 +409,35 @@
           "tp_points": 550,
           "tol_points": 150,
           "wick_mode": "OBI>=0.18 (3s)",
-          "trades": 15,
+          "trades": 13,
           "win_rate": 50.0,
           "r_profit_factor": 1.25,
           "oos_r_pf": 1.1,
           "net_r": 0.75
         },
         {
+          "shape": "DOUBLE_ZONE",
+          "mode": "POC_PULLBACK",
+          "tp_points": 750,
+          "tol_points": 150,
+          "wick_mode": "OBI>=0.18 (3s)",
+          "trades": 24,
+          "win_rate": 40.0,
+          "r_profit_factor": 0.84,
+          "oos_r_pf": 0.95,
+          "net_r": -0.98
+        },
+        {
           "shape": "D_SHAPED",
-          "mode": "VALLEY_MIGRATION",
+          "mode": "POC_PULLBACK",
           "tp_points": 550,
           "tol_points": 150,
           "wick_mode": "OBI>=0.18 (3s)",
-          "trades": 7,
-          "win_rate": 0.0,
-          "r_profit_factor": 0.0,
+          "trades": 13,
+          "win_rate": 20.0,
+          "r_profit_factor": 0.31,
           "oos_r_pf": 0.95,
-          "net_r": -2.0
+          "net_r": -2.75
         }
       ],
       "recent_sim_trades": [
@@ -446,8 +447,8 @@
           "side": "LONG",
           "entry_time": "30/11 21:15",
           "exit_time": "30/11 23:00",
-          "entry": 3637.27,
-          "exit": 3637.27,
+          "entry": 3631.28,
+          "exit": 3631.28,
           "r": 0.0,
           "pnl": 0.0
         },
@@ -457,19 +458,30 @@
           "side": "LONG",
           "entry_time": "30/11 20:15",
           "exit_time": "30/11 20:45",
-          "entry": 3637.27,
-          "exit": 3637.27,
+          "entry": 3631.28,
+          "exit": 3631.28,
           "r": 0.0,
           "pnl": 0.0
         },
         {
           "engine": "SCALP",
-          "shape": "D_SHAPED (VALLEY)",
+          "shape": "D_SHAPED (POC_PU)",
+          "side": "LONG",
+          "entry_time": "30/11 17:45",
+          "exit_time": "30/11 18:30",
+          "entry": 3645.07,
+          "exit": 3636.07,
+          "r": -1.0,
+          "pnl": -10.0
+        },
+        {
+          "engine": "SCALP",
+          "shape": "D_SHAPED (POC_PU)",
           "side": "SHORT",
           "entry_time": "30/11 15:45",
-          "exit_time": "30/11 16:00",
-          "entry": 3649.75,
-          "exit": 3649.75,
+          "exit_time": "30/11 16:15",
+          "entry": 3645.07,
+          "exit": 3645.07,
           "r": 0.0,
           "pnl": 0.0
         },
@@ -479,8 +491,8 @@
           "side": "SHORT",
           "entry_time": "30/11 11:15",
           "exit_time": "30/11 11:30",
-          "entry": 3672.61,
-          "exit": 3672.61,
+          "entry": 3666.62,
+          "exit": 3666.62,
           "r": 0.0,
           "pnl": 0.0
         },
@@ -490,8 +502,8 @@
           "side": "SHORT",
           "entry_time": "30/11 09:45",
           "exit_time": "30/11 10:30",
-          "entry": 3662.92,
-          "exit": 3669.09,
+          "entry": 3656.93,
+          "exit": 3663.1,
           "r": -1.0,
           "pnl": -10.0
         },
@@ -501,8 +513,8 @@
           "side": "LONG",
           "entry_time": "27/11 17:00",
           "exit_time": "27/11 17:15",
-          "entry": 3643.84,
-          "exit": 3643.84,
+          "entry": 3637.85,
+          "exit": 3637.85,
           "r": 0.0,
           "pnl": 0.0
         },
@@ -512,10 +524,21 @@
           "side": "SHORT",
           "entry_time": "25/11 10:45",
           "exit_time": "25/11 11:15",
-          "entry": 3543.44,
-          "exit": 3532.19,
+          "entry": 3537.45,
+          "exit": 3526.2,
           "r": 1.25,
           "pnl": 12.5
+        },
+        {
+          "engine": "SCALP",
+          "shape": "D_SHAPED (POC_PU)",
+          "side": "SHORT",
+          "entry_time": "25/11 04:00",
+          "exit_time": "25/11 04:45",
+          "entry": 3527.1,
+          "exit": 3527.1,
+          "r": 0.0,
+          "pnl": 0.0
         },
         {
           "engine": "SCALP",
@@ -523,19 +546,19 @@
           "side": "LONG",
           "entry_time": "24/11 13:30",
           "exit_time": "24/11 13:45",
-          "entry": 3597.33,
-          "exit": 3597.33,
+          "entry": 3591.34,
+          "exit": 3591.34,
           "r": 0.0,
           "pnl": 0.0
         },
         {
           "engine": "SCALP",
-          "shape": "D_SHAPED (VALLEY)",
+          "shape": "D_SHAPED (POC_PU)",
           "side": "SHORT",
           "entry_time": "24/11 12:00",
           "exit_time": "24/11 12:30",
-          "entry": 3604.86,
-          "exit": 3611.95,
+          "entry": 3597.58,
+          "exit": 3604.67,
           "r": -1.0,
           "pnl": -10.0
         },
@@ -545,41 +568,19 @@
           "side": "LONG",
           "entry_time": "24/11 07:00",
           "exit_time": "24/11 07:30",
-          "entry": 3603.67,
-          "exit": 3603.67,
+          "entry": 3597.68,
+          "exit": 3597.68,
           "r": 0.0,
           "pnl": 0.0
         },
         {
           "engine": "SCALP",
-          "shape": "D_SHAPED (VALLEY)",
+          "shape": "D_SHAPED (POC_PU)",
           "side": "LONG",
           "entry_time": "23/11 13:30",
           "exit_time": "23/11 13:45",
-          "entry": 3602.36,
-          "exit": 3602.36,
-          "r": 0.0,
-          "pnl": 0.0
-        },
-        {
-          "engine": "SCALP",
-          "shape": "D_SHAPED (VALLEY)",
-          "side": "LONG",
-          "entry_time": "23/11 12:30",
-          "exit_time": "23/11 13:00",
-          "entry": 3601.75,
-          "exit": 3601.75,
-          "r": 0.0,
-          "pnl": 0.0
-        },
-        {
-          "engine": "SCALP",
-          "shape": "DOUBLE_ZONE (POC_PU)",
-          "side": "LONG",
-          "entry_time": "23/11 06:45",
-          "exit_time": "23/11 07:00",
-          "entry": 3604.09,
-          "exit": 3604.09,
+          "entry": 3597.95,
+          "exit": 3597.95,
           "r": 0.0,
           "pnl": 0.0
         },
@@ -589,8 +590,8 @@
           "side": "LONG",
           "entry_time": "19/11 07:45",
           "exit_time": "19/11 08:00",
-          "entry": 3721.43,
-          "exit": 3721.43,
+          "entry": 3715.44,
+          "exit": 3715.44,
           "r": 0.0,
           "pnl": 0.0
         },
@@ -600,8 +601,8 @@
           "side": "LONG",
           "entry_time": "19/11 06:00",
           "exit_time": "19/11 06:45",
-          "entry": 3721.43,
-          "exit": 3712.43,
+          "entry": 3715.44,
+          "exit": 3706.44,
           "r": -1.0,
           "pnl": -10.0
         },
@@ -611,8 +612,8 @@
           "side": "SHORT",
           "entry_time": "19/11 04:30",
           "exit_time": "19/11 05:00",
-          "entry": 3708.43,
-          "exit": 3717.43,
+          "entry": 3702.44,
+          "exit": 3711.44,
           "r": -1.0,
           "pnl": -10.0
         }
@@ -623,140 +624,140 @@
     "shape": "P_SHAPED",
     "title_th": "③ P-SHAPED (ยอดสะสมบน / Long Liquidation)",
     "desc_th": "โวลุ่มสะสมด้านบน (POC Pos >= 64%) ตลาดพักฐานบนยอดโวลุ่ม รอ OrderFlow เลือกทาง",
-    "poc": 3785.59,
-    "vah": 3799.27,
-    "val": 3730.86,
+    "poc": 3779.6,
+    "vah": 3793.28,
+    "val": 3704.35,
     "poc_pos_pct": 64.1,
-    "lower_peak": 3730.86,
-    "upper_peak": 3799.27,
+    "lower_peak": 3704.35,
+    "upper_peak": 3793.28,
     "valley": null,
     "histogram": [
       {
-        "price": 3648.78,
-        "volume": 3625
+        "price": 3642.79,
+        "volume": 3626
       },
       {
-        "price": 3655.62,
-        "volume": 6840
+        "price": 3649.63,
+        "volume": 6839
       },
       {
-        "price": 3662.46,
-        "volume": 6362
+        "price": 3656.47,
+        "volume": 9495
       },
       {
-        "price": 3669.3,
-        "volume": 4467
+        "price": 3663.31,
+        "volume": 24074
       },
       {
-        "price": 3676.14,
-        "volume": 7320
+        "price": 3670.15,
+        "volume": 17927
       },
       {
-        "price": 3682.98,
-        "volume": 4243
+        "price": 3676.99,
+        "volume": 15375
       },
       {
-        "price": 3689.82,
-        "volume": 7410
+        "price": 3683.83,
+        "volume": 11054
       },
       {
-        "price": 3696.66,
-        "volume": 17695
+        "price": 3690.67,
+        "volume": 28571
       },
       {
-        "price": 3703.5,
-        "volume": 18626
+        "price": 3697.51,
+        "volume": 28092
       },
       {
-        "price": 3710.34,
-        "volume": 11816
+        "price": 3704.35,
+        "volume": 23527
       },
       {
-        "price": 3717.18,
-        "volume": 21938
+        "price": 3711.19,
+        "volume": 23351
       },
       {
-        "price": 3724.02,
-        "volume": 32362
+        "price": 3718.03,
+        "volume": 32371
       },
       {
-        "price": 3730.86,
-        "volume": 33794
+        "price": 3724.87,
+        "volume": 33786
       },
       {
-        "price": 3737.7,
-        "volume": 28570
+        "price": 3731.71,
+        "volume": 28567
       },
       {
-        "price": 3744.54,
+        "price": 3738.55,
         "volume": 8669
       },
       {
-        "price": 3751.38,
-        "volume": 32599
+        "price": 3745.39,
+        "volume": 32601
       },
       {
-        "price": 3758.23,
-        "volume": 22343
+        "price": 3752.24,
+        "volume": 17195
       },
       {
-        "price": 3765.07,
-        "volume": 52255
+        "price": 3759.08,
+        "volume": 40189
       },
       {
-        "price": 3771.91,
-        "volume": 64613
+        "price": 3765.92,
+        "volume": 32539
       },
       {
-        "price": 3778.75,
-        "volume": 58829
+        "price": 3772.76,
+        "volume": 42917
       },
       {
-        "price": 3785.59,
-        "volume": 99460
+        "price": 3779.6,
+        "volume": 84996
       },
       {
-        "price": 3792.43,
-        "volume": 78309
+        "price": 3786.44,
+        "volume": 64829
       },
       {
-        "price": 3799.27,
-        "volume": 35154
+        "price": 3793.28,
+        "volume": 26310
       },
       {
-        "price": 3806.11,
-        "volume": 6719
+        "price": 3800.12,
+        "volume": 6717
       },
       {
-        "price": 3812.95,
-        "volume": 17871
+        "price": 3806.96,
+        "volume": 17878
       },
       {
-        "price": 3819.79,
+        "price": 3813.8,
         "volume": 0
       },
       {
-        "price": 3826.63,
-        "volume": 3541
+        "price": 3820.64,
+        "volume": 3540
       },
       {
-        "price": 3833.47,
-        "volume": 3696
+        "price": 3827.48,
+        "volume": 2986
       },
       {
-        "price": 3840.31,
-        "volume": 6159
+        "price": 3834.32,
+        "volume": 6161
       },
       {
-        "price": 3847.15,
-        "volume": 13761
+        "price": 3841.16,
+        "volume": 13997
       },
       {
-        "price": 3853.99,
-        "volume": 4421
+        "price": 3848.0,
+        "volume": 4422
       },
       {
-        "price": 3860.83,
+        "price": 3854.84,
         "volume": 0
       }
     ]
@@ -766,84 +767,104 @@
       "atr_sl_mult": 1.8,
       "rr_mult": 2.2,
       "adx_thresh": 24,
-      "trades": 58,
-      "win_rate": 34.1,
-      "r_profit_factor": 1.14,
-      "sharpe": 0.34,
-      "sortino": 0.46,
-      "calmar": 0.26,
-      "net_r": 3.8,
-      "max_dd_r": 14.6,
+      "trades": 56,
+      "win_rate": 31.6,
+      "r_profit_factor": 1.02,
+      "sharpe": 0.04,
+      "sortino": 0.05,
+      "calmar": 0.03,
+      "net_r": 0.4,
+      "max_dd_r": 13.6,
       "equity_curve_r": [
         0.0,
+        -1.0,
+        -2.0,
+        -2.0,
+        0.2,
+        2.4,
+        2.4,
+        1.4,
+        3.6,
+        2.6,
+        4.8,
+        7.0,
+        6.0,
+        6.0,
+        6.0,
+        6.0,
+        5.0,
+        4.0,
+        4.0,
+        6.2,
+        8.4,
+        10.6,
+        12.8,
+        11.8,
+        11.8,
+        10.8,
+        9.8,
+        8.8,
+        8.8,
+        8.8,
+        11.0,
+        10.0,
+        9.0,
+        9.0,
+        8.0,
+        7.0,
+        6.0,
+        6.0,
+        5.0,
+        5.0,
+        5.0,
+        5.0,
+        5.0,
+        4.0,
+        3.0,
+        2.0,
+        4.2,
+        3.2,
+        3.2,
+        2.2,
         2.2,
         1.2,
         0.2,
         -0.8,
-        -0.8,
         1.4,
-        3.6,
-        3.6,
-        2.6,
-        4.8,
-        3.8,
-        6.0,
-        8.2,
-        7.2,
-        7.2,
-        7.2,
-        7.2,
-        6.2,
-        5.2,
-        5.2,
-        7.4,
-        9.6,
-        11.8,
-        14.0,
-        16.2,
-        15.2,
-        15.2,
-        14.2,
-        13.2,
-        12.2,
-        12.2,
-        12.2,
-        11.2,
-        13.4,
-        12.4,
-        11.4,
-        11.4,
-        10.4,
-        9.4,
-        8.4,
-        8.4,
-        7.4,
-        7.4,
-        7.4,
-        7.4,
-        7.4,
-        6.4,
-        5.4,
-        4.4,
-        6.6,
-        5.6,
-        5.6,
-        4.6,
-        4.6,
-        3.6,
-        2.6,
-        1.6,
-        3.8
+        0.4,
+        0.4
       ],
       "recent_sim_trades": [
         {
           "engine": "TREND",
           "factor": "EMA21_PULLBACK",
           "side": "SHORT",
+          "entry_time": "14/12 20:15",
+          "exit_time": "15/12 00:00",
+          "entry": 3665.46,
+          "exit": 3665.46,
+          "r": 0.0,
+          "pnl": 0.0
+        },
+        {
+          "engine": "TREND",
+          "factor": "EMA21_PULLBACK",
+          "side": "SHORT",
+          "entry_time": "14/12 13:00",
+          "exit_time": "14/12 13:45",
+          "entry": 3695.46,
+          "exit": 3711.08,
+          "r": -1.0,
+          "pnl": -75.0
+        },
+        {
+          "engine": "TREND",
+          "factor": "EMA21_PULLBACK",
+          "side": "SHORT",
           "entry_time": "14/12 02:30",
           "exit_time": "14/12 10:30",
-          "entry": 3722.55,
-          "exit": 3680.18,
+          "entry": 3716.57,
+          "exit": 3674.2,
           "r": 2.2,
           "pnl": 165.0
         },
@@ -853,8 +874,8 @@
           "side": "LONG",
           "entry_time": "14/12 00:45",
           "exit_time": "14/12 01:30",
-          "entry": 3738.95,
-          "exit": 3723.43,
+          "entry": 3732.96,
+          "exit": 3717.44,
           "r": -1.0,
           "pnl": -75.0
         },
@@ -864,8 +885,8 @@
           "side": "SHORT",
           "entry_time": "11/12 16:15",
           "exit_time": "13/12 23:15",
-          "entry": 3716.86,
-          "exit": 3743.01,
+          "entry": 3710.87,
+          "exit": 3737.02,
           "r": -1.0,
           "pnl": -75.0
         },
@@ -875,8 +896,8 @@
           "side": "SHORT",
           "entry_time": "11/12 12:45",
           "exit_time": "11/12 13:15",
-          "entry": 3720.75,
-          "exit": 3734.31,
+          "entry": 3714.77,
+          "exit": 3728.33,
           "r": -1.0,
           "pnl": -75.0
         },
@@ -886,8 +907,8 @@
           "side": "LONG",
           "entry_time": "10/12 10:45",
           "exit_time": "10/12 13:30",
-          "entry": 3784.36,
-          "exit": 3784.36,
+          "entry": 3778.37,
+          "exit": 3778.37,
           "r": 0.0,
           "pnl": 0.0
         },
@@ -897,8 +918,8 @@
           "side": "LONG",
           "entry_time": "10/12 04:30",
           "exit_time": "10/12 07:45",
-          "entry": 3795.55,
-          "exit": 3771.47,
+          "entry": 3789.57,
+          "exit": 3765.49,
           "r": -1.0,
           "pnl": -75.0
         },
@@ -908,8 +929,8 @@
           "side": "LONG",
           "entry_time": "09/12 20:00",
           "exit_time": "09/12 20:30",
-          "entry": 3784.36,
-          "exit": 3784.36,
+          "entry": 3778.37,
+          "exit": 3778.37,
           "r": 0.0,
           "pnl": 0.0
         },
@@ -919,30 +940,8 @@
           "side": "LONG",
           "entry_time": "09/12 16:00",
           "exit_time": "09/12 19:00",
-          "entry": 3794.25,
-          "exit": 3773.09,
-          "r": -1.0,
-          "pnl": -75.0
-        },
-        {
-          "engine": "TREND",
-          "factor": "EMA21_PULLBACK",
-          "side": "LONG",
-          "entry_time": "09/12 11:00",
-          "exit_time": "09/12 15:00",
-          "entry": 3782.55,
-          "exit": 3816.24,
-          "r": 2.2,
-          "pnl": 165.0
-        },
-        {
-          "engine": "TREND",
-          "factor": "EMA21_PULLBACK",
-          "side": "LONG",
-          "entry_time": "09/12 00:45",
-          "exit_time": "09/12 01:00",
-          "entry": 3769.36,
-          "exit": 3757.63,
+          "entry": 3788.27,
+          "exit": 3767.11,
           "r": -1.0,
           "pnl": -75.0
         }
@@ -952,7 +951,7 @@
   "session_stable_profiles": {
     "engine": "VECTOR_GRID_BOOTSTRAP_MC_V1",
     "status": "OK",
-    "generated_at": "2026-12-14 18:13:40",
+    "generated_at": "2026-12-15 15:39:06",
     "methodology": {
       "sessions_bkk": [
         {
@@ -1026,9 +1025,9 @@
       "ASIA": {
         "session": "ASIA",
         "window_bkk": "06:00-13:59",
-        "bars_in_vault": 1816,
-        "volatility_factor": 0.964,
-        "avg_atr_usd": 7.61,
+        "bars_in_vault": 1820,
+        "volatility_factor": 0.967,
+        "avg_atr_usd": 7.66,
         "friction_usd": {
           "spread": 0.193,
           "slippage": 0.193,
@@ -1036,120 +1035,120 @@
         },
         "grid_combos": 1344,
         "candidates_evaluated": 1344,
-        "candidates_qualified": 26,
+        "candidates_qualified": 9,
         "filter_level_used": 1,
-        "candidates_mc_tested": 26,
+        "candidates_mc_tested": 9,
         "mc_iterations_used": 250000,
         "winner": {
           "formula": "DOUBLE_BOTTOM_TOP",
           "sl_atr_mult": 0.65,
-          "rr": 2.4,
+          "rr": 2.2,
           "be_rule": "NO_BE",
-          "trades": 49,
-          "longs": 35,
+          "trades": 47,
+          "longs": 33,
           "shorts": 14,
-          "win_rate": 0.3673,
-          "win_rate_pct": 36.7,
-          "net_r": 8.648,
-          "expectancy_r": 0.1765,
-          "profit_factor": 1.261,
-          "raw_max_dd_r": 5.035,
-          "median_r": 8.588,
-          "p05_worst_r": -8.759,
-          "max_dd_95": 17.49,
-          "stability_score": -0.1839,
-          "mc_iterations": 9616,
-          "sigma_spread_r": 0.0238,
-          "sl_median_usd": 5.683
+          "win_rate": 0.3617,
+          "win_rate_pct": 36.2,
+          "net_r": 3.968,
+          "expectancy_r": 0.0844,
+          "profit_factor": 1.123,
+          "raw_max_dd_r": 10.878,
+          "median_r": 3.935,
+          "p05_worst_r": -12.303,
+          "max_dd_95": 18.4,
+          "stability_score": -0.2418,
+          "mc_iterations": 27778,
+          "sigma_spread_r": 0.0247,
+          "sl_median_usd": 5.469
         },
         "top_stable_candidates": [
           {
             "formula": "DOUBLE_BOTTOM_TOP",
             "sl_atr_mult": 0.65,
+            "rr": 2.2,
+            "be_rule": "NO_BE",
+            "trades": 47,
+            "win_rate_pct": 36.2,
+            "net_r": 3.968,
+            "median_r": 3.935,
+            "p05_worst_r": -12.303,
+            "max_dd_95": 18.4,
+            "stability_score": -0.2418,
+            "mc_iterations": 27778
+          },
+          {
+            "formula": "DOUBLE_BOTTOM_TOP",
+            "sl_atr_mult": 0.65,
             "rr": 2.4,
             "be_rule": "NO_BE",
-            "trades": 49,
-            "win_rate_pct": 36.7,
-            "net_r": 8.648,
-            "median_r": 8.588,
-            "p05_worst_r": -8.759,
-            "max_dd_95": 17.49,
-            "stability_score": -0.1839,
-            "mc_iterations": 9616
+            "trades": 47,
+            "win_rate_pct": 36.2,
+            "net_r": 5.316,
+            "median_r": 5.182,
+            "p05_worst_r": -12.867,
+            "max_dd_95": 18.468,
+            "stability_score": -0.252,
+            "mc_iterations": 27778
           },
           {
             "formula": "DOUBLE_BOTTOM_TOP",
             "sl_atr_mult": 0.65,
             "rr": 2.4,
             "be_rule": "TIME_EXIT_12B",
-            "trades": 49,
-            "win_rate_pct": 36.7,
-            "net_r": 8.648,
-            "median_r": 8.619,
-            "p05_worst_r": -9.485,
-            "max_dd_95": 17.517,
-            "stability_score": -0.1989,
-            "mc_iterations": 9616
+            "trades": 47,
+            "win_rate_pct": 36.2,
+            "net_r": 3.888,
+            "median_r": 3.78,
+            "p05_worst_r": -13.27,
+            "max_dd_95": 18.892,
+            "stability_score": -0.2541,
+            "mc_iterations": 27778
           },
           {
             "formula": "DOUBLE_BOTTOM_TOP",
-            "sl_atr_mult": 0.55,
-            "rr": 2.4,
+            "sl_atr_mult": 0.75,
+            "rr": 2.0,
             "be_rule": "NO_BE",
-            "trades": 50,
-            "win_rate_pct": 36.0,
-            "net_r": 7.153,
-            "median_r": 7.21,
-            "p05_worst_r": -10.184,
-            "max_dd_95": 18.151,
-            "stability_score": -0.202,
-            "mc_iterations": 9615
+            "trades": 47,
+            "win_rate_pct": 36.2,
+            "net_r": 0.907,
+            "median_r": 0.896,
+            "p05_worst_r": -14.332,
+            "max_dd_95": 19.418,
+            "stability_score": -0.267,
+            "mc_iterations": 27777
           },
           {
             "formula": "DOUBLE_BOTTOM_TOP",
-            "sl_atr_mult": 0.55,
-            "rr": 2.4,
-            "be_rule": "TIME_EXIT_12B",
-            "trades": 50,
-            "win_rate_pct": 36.0,
-            "net_r": 7.153,
-            "median_r": 7.114,
-            "p05_worst_r": -10.202,
-            "max_dd_95": 18.184,
-            "stability_score": -0.202,
-            "mc_iterations": 9615
-          },
-          {
-            "formula": "DOUBLE_BOTTOM_TOP",
-            "sl_atr_mult": 0.45,
-            "rr": 2.4,
+            "sl_atr_mult": 0.65,
+            "rr": 2.0,
             "be_rule": "NO_BE",
-            "trades": 50,
-            "win_rate_pct": 36.0,
-            "net_r": 6.681,
-            "median_r": 6.688,
-            "p05_worst_r": -10.806,
-            "max_dd_95": 18.689,
-            "stability_score": -0.2082,
-            "mc_iterations": 9615
+            "trades": 47,
+            "win_rate_pct": 36.2,
+            "net_r": 0.568,
+            "median_r": 0.551,
+            "p05_worst_r": -14.744,
+            "max_dd_95": 19.743,
+            "stability_score": -0.2701,
+            "mc_iterations": 27777
           }
         ],
-        "runtime_sec": 0.71
+        "runtime_sec": 0.61
       },
       "LONDON": {
         "session": "LONDON",
         "window_bkk": "14:00-18:59",
-        "bars_in_vault": 1129,
-        "volatility_factor": 0.926,
-        "avg_atr_usd": 7.31,
+        "bars_in_vault": 1126,
+        "volatility_factor": 0.928,
+        "avg_atr_usd": 7.35,
         "friction_usd": {
-          "spread": 0.185,
-          "slippage": 0.185,
-          "total": 0.37
+          "spread": 0.186,
+          "slippage": 0.186,
+          "total": 0.372
         },
         "grid_combos": 1344,
         "candidates_evaluated": 1344,
-        "candidates_qualified": 200,
+        "candidates_qualified": 212,
         "filter_level_used": 1,
         "candidates_mc_tested": 125,
         "mc_iterations_used": 250000,
@@ -1157,79 +1156,51 @@
           "formula": "LIQUIDITY_SWEEP",
           "sl_atr_mult": 0.65,
           "rr": 1.2,
-          "be_rule": "NO_BE",
-          "trades": 34,
-          "longs": 16,
-          "shorts": 18,
-          "win_rate": 0.6176,
-          "win_rate_pct": 61.8,
-          "net_r": 9.621,
-          "expectancy_r": 0.283,
-          "profit_factor": 1.688,
-          "raw_max_dd_r": 4.298,
-          "median_r": 9.588,
-          "p05_worst_r": 0.571,
-          "max_dd_95": 7.455,
-          "stability_score": 0.0473,
+          "be_rule": "TIME_EXIT_12B",
+          "trades": 37,
+          "longs": 18,
+          "shorts": 19,
+          "win_rate": 0.6757,
+          "win_rate_pct": 67.6,
+          "net_r": 15.172,
+          "expectancy_r": 0.41,
+          "profit_factor": 2.175,
+          "raw_max_dd_r": 2.154,
+          "median_r": 15.233,
+          "p05_worst_r": 4.336,
+          "max_dd_95": 6.135,
+          "stability_score": 0.4776,
           "mc_iterations": 2000,
-          "sigma_spread_r": 0.0259,
-          "sl_median_usd": 4.991
+          "sigma_spread_r": 0.0262,
+          "sl_median_usd": 4.963
         },
         "top_stable_candidates": [
           {
             "formula": "LIQUIDITY_SWEEP",
             "sl_atr_mult": 0.65,
             "rr": 1.2,
-            "be_rule": "NO_BE",
-            "trades": 34,
-            "win_rate_pct": 61.8,
-            "net_r": 9.621,
-            "median_r": 9.588,
-            "p05_worst_r": 0.571,
-            "max_dd_95": 7.455,
-            "stability_score": 0.0473,
-            "mc_iterations": 2000
-          },
-          {
-            "formula": "LIQUIDITY_SWEEP",
-            "sl_atr_mult": 0.75,
-            "rr": 1.6,
             "be_rule": "TIME_EXIT_12B",
-            "trades": 34,
-            "win_rate_pct": 55.9,
-            "net_r": 13.142,
-            "median_r": 13.144,
-            "p05_worst_r": 0.318,
-            "max_dd_95": 7.973,
-            "stability_score": 0.0223,
+            "trades": 37,
+            "win_rate_pct": 67.6,
+            "net_r": 15.172,
+            "median_r": 15.233,
+            "p05_worst_r": 4.336,
+            "max_dd_95": 6.135,
+            "stability_score": 0.4776,
             "mc_iterations": 2000
           },
           {
             "formula": "LIQUIDITY_SWEEP",
-            "sl_atr_mult": 0.75,
-            "rr": 1.6,
+            "sl_atr_mult": 0.65,
+            "rr": 1.2,
             "be_rule": "NO_BE",
-            "trades": 34,
-            "win_rate_pct": 55.9,
-            "net_r": 13.142,
-            "median_r": 13.134,
-            "p05_worst_r": 0.247,
-            "max_dd_95": 8.365,
-            "stability_score": 0.0165,
-            "mc_iterations": 2000
-          },
-          {
-            "formula": "LIQUIDITY_SWEEP",
-            "sl_atr_mult": 0.75,
-            "rr": 1.8,
-            "be_rule": "NO_BE",
-            "trades": 34,
-            "win_rate_pct": 52.9,
-            "net_r": 14.142,
-            "median_r": 14.138,
-            "p05_worst_r": 0.174,
-            "max_dd_95": 8.88,
-            "stability_score": 0.0104,
+            "trades": 37,
+            "win_rate_pct": 67.6,
+            "net_r": 15.172,
+            "median_r": 15.198,
+            "p05_worst_r": 4.424,
+            "max_dd_95": 6.363,
+            "stability_score": 0.4698,
             "mc_iterations": 2000
           },
           {
@@ -1237,55 +1208,83 @@
             "sl_atr_mult": 0.65,
             "rr": 1.8,
             "be_rule": "NO_BE",
-            "trades": 34,
-            "win_rate_pct": 52.9,
-            "net_r": 13.821,
-            "median_r": 13.871,
-            "p05_worst_r": -0.049,
-            "max_dd_95": 8.951,
-            "stability_score": -0.0029,
+            "trades": 37,
+            "win_rate_pct": 56.8,
+            "net_r": 18.972,
+            "median_r": 19.032,
+            "p05_worst_r": 4.92,
+            "max_dd_95": 8.04,
+            "stability_score": 0.3473,
+            "mc_iterations": 2000
+          },
+          {
+            "formula": "LIQUIDITY_SWEEP",
+            "sl_atr_mult": 0.65,
+            "rr": 1.4,
+            "be_rule": "TIME_EXIT_12B",
+            "trades": 37,
+            "win_rate_pct": 62.2,
+            "net_r": 15.372,
+            "median_r": 15.4,
+            "p05_worst_r": 3.479,
+            "max_dd_95": 7.27,
+            "stability_score": 0.2975,
+            "mc_iterations": 2000
+          },
+          {
+            "formula": "LIQUIDITY_SWEEP",
+            "sl_atr_mult": 0.65,
+            "rr": 1.4,
+            "be_rule": "NO_BE",
+            "trades": 37,
+            "win_rate_pct": 62.2,
+            "net_r": 15.372,
+            "median_r": 15.364,
+            "p05_worst_r": 3.347,
+            "max_dd_95": 7.414,
+            "stability_score": 0.2806,
             "mc_iterations": 2000
           }
         ],
-        "runtime_sec": 0.52
+        "runtime_sec": 0.56
       },
       "NY_OVERLAP": {
         "session": "NY_OVERLAP",
         "window_bkk": "19:00-22:59",
         "bars_in_vault": 902,
-        "volatility_factor": 1.185,
-        "avg_atr_usd": 9.35,
+        "volatility_factor": 1.178,
+        "avg_atr_usd": 9.33,
         "friction_usd": {
-          "spread": 0.237,
-          "slippage": 0.237,
-          "total": 0.474
+          "spread": 0.236,
+          "slippage": 0.236,
+          "total": 0.472
         },
         "grid_combos": 1344,
         "candidates_evaluated": 1344,
-        "candidates_qualified": 78,
+        "candidates_qualified": 132,
         "filter_level_used": 1,
-        "candidates_mc_tested": 78,
+        "candidates_mc_tested": 125,
         "mc_iterations_used": 250000,
         "winner": {
           "formula": "RSI_ENGULFING",
           "sl_atr_mult": 0.75,
           "rr": 2.4,
           "be_rule": "TIME_EXIT_12B",
-          "trades": 25,
+          "trades": 26,
           "longs": 14,
-          "shorts": 11,
-          "win_rate": 0.44,
-          "win_rate_pct": 44.0,
-          "net_r": 9.993,
-          "expectancy_r": 0.3997,
-          "profit_factor": 1.664,
-          "raw_max_dd_r": 8.571,
-          "median_r": 10.092,
-          "p05_worst_r": -3.526,
-          "max_dd_95": 10.21,
-          "stability_score": -0.152,
-          "mc_iterations": 3206,
-          "sigma_spread_r": 0.0242,
+          "shorts": 12,
+          "win_rate": 0.4615,
+          "win_rate_pct": 46.2,
+          "net_r": 12.347,
+          "expectancy_r": 0.4749,
+          "profit_factor": 1.821,
+          "raw_max_dd_r": 5.732,
+          "median_r": 12.34,
+          "p05_worst_r": -0.99,
+          "max_dd_95": 9.312,
+          "stability_score": -0.0491,
+          "mc_iterations": 2000,
+          "sigma_spread_r": 0.0241,
           "sl_median_usd": 6.852
         },
         "top_stable_candidates": [
@@ -1294,80 +1293,80 @@
             "sl_atr_mult": 0.75,
             "rr": 2.4,
             "be_rule": "TIME_EXIT_12B",
-            "trades": 25,
-            "win_rate_pct": 44.0,
-            "net_r": 9.993,
-            "median_r": 10.092,
-            "p05_worst_r": -3.526,
-            "max_dd_95": 10.21,
-            "stability_score": -0.152,
-            "mc_iterations": 3206
+            "trades": 26,
+            "win_rate_pct": 46.2,
+            "net_r": 12.347,
+            "median_r": 12.34,
+            "p05_worst_r": -0.99,
+            "max_dd_95": 9.312,
+            "stability_score": -0.0491,
+            "mc_iterations": 2000
+          },
+          {
+            "formula": "HYBRID_REGIME",
+            "sl_atr_mult": 0.65,
+            "rr": 1.4,
+            "be_rule": "NO_BE",
+            "trades": 95,
+            "win_rate_pct": 52.6,
+            "net_r": 16.962,
+            "median_r": 16.96,
+            "p05_worst_r": -2.314,
+            "max_dd_95": 15.439,
+            "stability_score": -0.0789,
+            "mc_iterations": 2000
+          },
+          {
+            "formula": "HYBRID_REGIME",
+            "sl_atr_mult": 0.65,
+            "rr": 1.4,
+            "be_rule": "TIME_EXIT_12B",
+            "trades": 95,
+            "win_rate_pct": 52.6,
+            "net_r": 16.962,
+            "median_r": 17.123,
+            "p05_worst_r": -2.391,
+            "max_dd_95": 14.842,
+            "stability_score": -0.0848,
+            "mc_iterations": 2000
           },
           {
             "formula": "RSI_ENGULFING",
             "sl_atr_mult": 0.75,
             "rr": 2.4,
             "be_rule": "NO_BE",
-            "trades": 25,
-            "win_rate_pct": 44.0,
-            "net_r": 9.157,
-            "median_r": 9.132,
-            "p05_worst_r": -4.267,
-            "max_dd_95": 10.479,
-            "stability_score": -0.1792,
-            "mc_iterations": 3206
+            "trades": 26,
+            "win_rate_pct": 46.2,
+            "net_r": 11.512,
+            "median_r": 11.466,
+            "p05_worst_r": -2.036,
+            "max_dd_95": 9.631,
+            "stability_score": -0.0976,
+            "mc_iterations": 2000
           },
           {
             "formula": "RSI_ENGULFING",
             "sl_atr_mult": 0.75,
             "rr": 2.2,
             "be_rule": "NO_BE",
-            "trades": 25,
-            "win_rate_pct": 44.0,
-            "net_r": 8.369,
-            "median_r": 8.338,
-            "p05_worst_r": -4.476,
-            "max_dd_95": 10.654,
-            "stability_score": -0.1849,
-            "mc_iterations": 3206
-          },
-          {
-            "formula": "RSI_ENGULFING",
-            "sl_atr_mult": 0.75,
-            "rr": 2.2,
-            "be_rule": "TIME_EXIT_12B",
-            "trades": 25,
-            "win_rate_pct": 44.0,
-            "net_r": 8.369,
-            "median_r": 8.368,
-            "p05_worst_r": -4.472,
-            "max_dd_95": 9.796,
-            "stability_score": -0.2009,
-            "mc_iterations": 3206
-          },
-          {
-            "formula": "HYBRID_REGIME",
-            "sl_atr_mult": 0.55,
-            "rr": 1.8,
-            "be_rule": "NO_BE",
-            "trades": 89,
-            "win_rate_pct": 43.8,
-            "net_r": 11.532,
-            "median_r": 11.562,
-            "p05_worst_r": -9.674,
-            "max_dd_95": 20.06,
-            "stability_score": -0.2113,
-            "mc_iterations": 3206
+            "trades": 26,
+            "win_rate_pct": 46.2,
+            "net_r": 10.523,
+            "median_r": 10.527,
+            "p05_worst_r": -2.308,
+            "max_dd_95": 9.72,
+            "stability_score": -0.1096,
+            "mc_iterations": 2000
           }
         ],
-        "runtime_sec": 0.59
+        "runtime_sec": 0.63
       },
       "LATE_NY": {
         "session": "LATE_NY",
         "window_bkk": "23:00-05:59",
-        "bars_in_vault": 1353,
+        "bars_in_vault": 1352,
         "volatility_factor": 0.965,
-        "avg_atr_usd": 7.61,
+        "avg_atr_usd": 7.64,
         "friction_usd": {
           "spread": 0.193,
           "slippage": 0.193,
@@ -1375,7 +1374,7 @@
         },
         "grid_combos": 1344,
         "candidates_evaluated": 1344,
-        "candidates_qualified": 140,
+        "candidates_qualified": 166,
         "filter_level_used": 1,
         "candidates_mc_tested": 125,
         "mc_iterations_used": 250000,
@@ -1384,19 +1383,19 @@
           "sl_atr_mult": 0.25,
           "rr": 2.4,
           "be_rule": "TIME_EXIT_12B",
-          "trades": 88,
-          "longs": 33,
-          "shorts": 55,
-          "win_rate": 0.4205,
-          "win_rate_pct": 42.0,
-          "net_r": 28.218,
-          "expectancy_r": 0.3207,
-          "profit_factor": 1.499,
-          "raw_max_dd_r": 8.606,
-          "median_r": 28.401,
-          "p05_worst_r": 3.879,
-          "max_dd_95": 17.489,
-          "stability_score": 0.0933,
+          "trades": 86,
+          "longs": 32,
+          "shorts": 54,
+          "win_rate": 0.4302,
+          "win_rate_pct": 43.0,
+          "net_r": 30.438,
+          "expectancy_r": 0.3539,
+          "profit_factor": 1.56,
+          "raw_max_dd_r": 7.565,
+          "median_r": 30.581,
+          "p05_worst_r": 6.358,
+          "max_dd_95": 16.207,
+          "stability_score": 0.1688,
           "mc_iterations": 2000,
           "sigma_spread_r": 0.0386,
           "sl_median_usd": 3.5
@@ -1407,13 +1406,13 @@
             "sl_atr_mult": 0.25,
             "rr": 2.4,
             "be_rule": "TIME_EXIT_12B",
-            "trades": 88,
-            "win_rate_pct": 42.0,
-            "net_r": 28.218,
-            "median_r": 28.401,
-            "p05_worst_r": 3.879,
-            "max_dd_95": 17.489,
-            "stability_score": 0.0933,
+            "trades": 86,
+            "win_rate_pct": 43.0,
+            "net_r": 30.438,
+            "median_r": 30.581,
+            "p05_worst_r": 6.358,
+            "max_dd_95": 16.207,
+            "stability_score": 0.1688,
             "mc_iterations": 2000
           },
           {
@@ -1421,13 +1420,27 @@
             "sl_atr_mult": 0.25,
             "rr": 2.4,
             "be_rule": "NO_BE",
+            "trades": 86,
+            "win_rate_pct": 43.0,
+            "net_r": 30.438,
+            "median_r": 30.438,
+            "p05_worst_r": 3.434,
+            "max_dd_95": 16.323,
+            "stability_score": 0.0905,
+            "mc_iterations": 2000
+          },
+          {
+            "formula": "TREND_PULLBACK",
+            "sl_atr_mult": 0.25,
+            "rr": 2.2,
+            "be_rule": "NO_BE",
             "trades": 88,
-            "win_rate_pct": 42.0,
-            "net_r": 28.218,
-            "median_r": 28.327,
-            "p05_worst_r": 3.607,
-            "max_dd_95": 17.112,
-            "stability_score": 0.0886,
+            "win_rate_pct": 44.3,
+            "net_r": 27.218,
+            "median_r": 27.356,
+            "p05_worst_r": 2.005,
+            "max_dd_95": 16.529,
+            "stability_score": 0.0538,
             "mc_iterations": 2000
           },
           {
@@ -1435,27 +1448,13 @@
             "sl_atr_mult": 0.25,
             "rr": 2.2,
             "be_rule": "TIME_EXIT_12B",
-            "trades": 90,
-            "win_rate_pct": 43.3,
-            "net_r": 24.997,
-            "median_r": 25.031,
-            "p05_worst_r": 0.062,
-            "max_dd_95": 17.137,
-            "stability_score": 0.0016,
-            "mc_iterations": 2000
-          },
-          {
-            "formula": "TREND_PULLBACK",
-            "sl_atr_mult": 0.25,
-            "rr": 2.2,
-            "be_rule": "NO_BE",
-            "trades": 90,
-            "win_rate_pct": 43.3,
-            "net_r": 24.997,
-            "median_r": 24.805,
-            "p05_worst_r": -0.451,
-            "max_dd_95": 17.494,
-            "stability_score": -0.0112,
+            "trades": 88,
+            "win_rate_pct": 44.3,
+            "net_r": 27.218,
+            "median_r": 27.028,
+            "p05_worst_r": 1.506,
+            "max_dd_95": 16.82,
+            "stability_score": 0.0397,
             "mc_iterations": 2000
           },
           {
@@ -1463,31 +1462,43 @@
             "sl_atr_mult": 0.45,
             "rr": 2.4,
             "be_rule": "NO_BE",
-            "trades": 83,
-            "win_rate_pct": 39.8,
-            "net_r": 19.804,
-            "median_r": 19.845,
-            "p05_worst_r": -4.061,
-            "max_dd_95": 18.458,
-            "stability_score": -0.0875,
+            "trades": 81,
+            "win_rate_pct": 40.7,
+            "net_r": 21.988,
+            "median_r": 21.675,
+            "p05_worst_r": -1.834,
+            "max_dd_95": 18.123,
+            "stability_score": -0.0412,
             "mc_iterations": 2000
           }
         ],
-        "runtime_sec": 0.7
+        "runtime_sec": 0.72
       }
     },
     "runtime_sec": 2.72,
     "vault_bars": 5200,
-    "vault_last_bar_utc": "2026-12-14 11:00"
+    "vault_last_bar_utc": "2026-12-15 08:15"
   },
   "scalp_journal": {
-    "wins": 4,
+    "wins": 5,
     "losses": 1,
-    "closed_trades": 5,
+    "closed_trades": 6,
     "open_trades": 1,
-    "net_live_pnl": 31.84,
-    "live_win_rate": 80.0,
+    "net_live_pnl": 39.74,
+    "live_win_rate": 83.3,
     "recent_trades": [
+      {
+        "opened_at_th": "15/12 15:39",
+        "factor": "DOUBLE_ZONE (POC_PU)",
+        "direction": "LONG",
+        "entry": 3703.64,
+        "sl": 3696.75,
+        "tp": 3712.25,
+        "lot_size": 0.01,
+        "risk_usd": 10.0,
+        "status": "OPEN",
+        "pnl": 0.0
+      },
       {
         "opened_at_th": "14/12 18:14",
         "factor": "P_SHAPED (MEAN_R)",
@@ -1497,8 +1508,9 @@
         "tp": 3690.76,
         "lot_size": 0.02,
         "risk_usd": 10.0,
-        "status": "OPEN",
-        "pnl": 0.0
+        "status": "WIN",
+        "pnl": 7.9,
+        "closed_at_th": "15/12 15:39"
       },
       {
         "opened_at_th": "09/12 21:53",
@@ -1610,7 +1622,7 @@
     "active_trade": null
   },
   "ai_engine_name": "MUE-X Quant V14.1",
-  "ai_analysis": "**1. Session Micro-VP 8H & Live OrderFlow (③ P-SHAPED (ยอดสะสมบน / Long Liquidation)):**\nSpot ปัจจุบัน **$3684.36** เกาะอยู่ในกรอบ Session 8H (VAL **$3695.4** / POC **$3712.17** / VAH **$3719.62**) | L2 OBI **+0.000** | Tick CVD **+0.0** (NEUTRAL_FLOW)\n\n**2. เงื่อนไขลั่นไก OrderFlow Execution Gate (ใช้งานจริง 3 ชั้น):**\n• **ชั้นที่ 1 (Location):** รอราคาเข้าใกล้จุดยิง Scalp **$3682.86** ในระยะไม่เกิน `±150 จุด`\n• **ชั้นที่ 2 (3s Sustained OBI):** แรงฝั่ง **LONG** ต้องยืนเหนือเกณฑ์ `+0.18` ต่อเนื่อง 3 วินาทีเต็ม (ตัดออเดอร์หลอก)\n• **ชั้นที่ 3 (60s Tape Delta):** แรงเคาะซื้อ/ขายจริง 60 วินาทีต้องสอดคล้องทิศทางจึงเปิดออเดอร์\n\n**3. แผนเข้าเทรด Scalp (LONG):** Entry **$3682.86** | SL **$3676.54** | BE (+316 จุด) **$3686.02** | TP **$3690.76**\n**4. แผน Trend Sniper (SHORT):** Entry **$3697.68** | SL **$3710.32** | TP **$3669.88** (WR 34.1%)",
+  "ai_analysis": "**1. Session Micro-VP 8H & Live OrderFlow (④ DOUBLE ZONE (ทรง 2 โซน / 2 ยอดโวลุ่ม)):**\nSpot ปัจจุบัน **$3704.77** เกาะอยู่ในกรอบ Session 8H (VAL **$3676.32** / POC **$3703.64** / VAH **$3709.1**) | L2 OBI **+0.000** | Tick CVD **+0.0** (NEUTRAL_FLOW)\n\n**2. เงื่อนไขลั่นไก OrderFlow Execution Gate (ใช้งานจริง 3 ชั้น):**\n• **ชั้นที่ 1 (Location):** รอราคาเข้าใกล้จุดยิง Scalp **$3703.64** ในระยะไม่เกิน `±150 จุด`\n• **ชั้นที่ 2 (3s Sustained OBI):** แรงฝั่ง **LONG** ต้องยืนเหนือเกณฑ์ `+0.18` ต่อเนื่อง 3 วินาทีเต็ม (ตัดออเดอร์หลอก)\n• **ชั้นที่ 3 (60s Tape Delta):** แรงเคาะซื้อ/ขายจริง 60 วินาทีต้องสอดคล้องทิศทางจึงเปิดออเดอร์\n\n**3. แผนเข้าเทรด Scalp (LONG):** Entry **$3703.64** | SL **$3696.75** | BE (+344 จุด) **$3707.08** | TP **$3712.25**\n**4. แผน Trend Sniper (SHORT):** Entry **$3694.97** | SL **$3708.76** | TP **$3664.64** (WR 31.6%)",
   "news": [
     {
       "time_th": "15/12 20:30 น.",
@@ -1619,18 +1631,18 @@
       "forecast": "0.2%",
       "previous": "0.3%",
       "is_upcoming": true,
-      "hours_away": 26.3,
-      "status": "อีก 26.3 ชม."
+      "hours_away": 4.8,
+      "status": "อีก 4.8 ชม."
     },
     {
       "time_th": "15/12 20:30 น.",
       "title": "PPI m/m",
       "impact": "High",
-      "forecast": "-0.2%",
+      "forecast": "-0.1%",
       "previous": "0.3%",
       "is_upcoming": true,
-      "hours_away": 26.3,
-      "status": "อีก 26.3 ชม."
+      "hours_away": 4.8,
+      "status": "อีก 4.8 ชม."
     },
     {
       "time_th": "16/12 20:30 น.",
@@ -1639,8 +1651,8 @@
       "forecast": "-0.1%",
       "previous": "0.6%",
       "is_upcoming": true,
-      "hours_away": 50.3,
-      "status": "อีก 50.3 ชม."
+      "hours_away": 28.8,
+      "status": "อีก 28.8 ชม."
     },
     {
       "time_th": "16/12 20:30 น.",
@@ -1649,18 +1661,18 @@
       "forecast": "0.0%",
       "previous": "0.2%",
       "is_upcoming": true,
-      "hours_away": 50.3,
-      "status": "อีก 50.3 ชม."
+      "hours_away": 28.8,
+      "status": "อีก 28.8 ชม."
     },
     {
       "time_th": "17/12 20:30 น.",
       "title": "Philly Fed Manufacturing Index",
       "impact": "Medium",
-      "forecast": "11.8",
+      "forecast": "12.3",
       "previous": "6.3",
       "is_upcoming": true,
-      "hours_away": 74.3,
-      "status": "อีก 74.3 ชม."
+      "hours_away": 52.8,
+      "status": "อีก 52.8 ชม."
     },
     {
       "time_th": "18/12 22:00 น.",
@@ -1669,8 +1681,8 @@
       "forecast": "55.8",
       "previous": "55.7",
       "is_upcoming": true,
-      "hours_away": 99.8,
-      "status": "อีก 99.8 ชม."
+      "hours_away": 78.3,
+      "status": "อีก 78.3 ชม."
     },
     {
       "time_th": "18/12 22:00 น.",
@@ -1679,8 +1691,8 @@
       "forecast": "-",
       "previous": "3.5%",
       "is_upcoming": true,
-      "hours_away": 99.8,
-      "status": "อีก 99.8 ชม."
+      "hours_away": 78.3,
+      "status": "อีก 78.3 ชม."
     }
   ]
 }
