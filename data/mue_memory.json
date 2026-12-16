@@ -1,46 +1,46 @@
 {
-  "generation": 37,
-  "last_evolved_at": "2026-12-15 15:39:32",
+  "generation": 38,
+  "last_evolved_at": "2026-12-16 10:56:16",
   "genes": {
     "D_SHAPED": {
-      "mode": "POC_PULLBACK",
-      "sl_points": 771,
+      "mode": "VALLEY_MIGRATION",
+      "sl_points": 752,
       "tp_points": 550,
       "tol_points": 150,
       "obi_min": 0.18,
-      "generation": 16,
+      "generation": 17,
       "fitness": 0.2,
-      "rule_th": "MUE-X Gen#16: POC_PULLBACK | Dynamic ATR SL (~771 จุด) / TP >= 550 จุด (±150 จุด + OBI >= 0.18)"
+      "rule_th": "MUE-X Gen#17: VALLEY_MIGRATION | Dynamic ATR SL (~752 จุด) / TP >= 550 จุด (±150 จุด + OBI >= 0.18)"
     },
     "B_SHAPED": {
       "mode": "MEAN_REVERSION",
-      "sl_points": 759,
+      "sl_points": 747,
       "tp_points": 550,
       "tol_points": 150,
       "obi_min": 0.18,
       "generation": 16,
-      "fitness": 0.5,
-      "rule_th": "MUE-X Gen#16: MEAN_REVERSION | Dynamic ATR SL (~759 จุด) / TP >= 550 จุด (±150 จุด + OBI >= 0.18)"
+      "fitness": 0.68,
+      "rule_th": "MUE-X Gen#16: MEAN_REVERSION | Dynamic ATR SL (~747 จุด) / TP >= 550 จุด (±150 จุด + OBI >= 0.18)"
     },
     "P_SHAPED": {
       "mode": "MEAN_REVERSION",
-      "sl_points": 726,
-      "tp_points": 550,
-      "tol_points": 150,
-      "obi_min": 0.18,
-      "generation": 3,
-      "fitness": 0.9,
-      "rule_th": "MUE-X Gen#3: MEAN_REVERSION | Dynamic ATR SL (~726 จุด) / TP >= 550 จุด (±150 จุด + OBI >= 0.18)"
-    },
-    "DOUBLE_ZONE": {
-      "mode": "POC_PULLBACK",
-      "sl_points": 750,
+      "sl_points": 688,
       "tp_points": 750,
       "tol_points": 150,
       "obi_min": 0.18,
       "generation": 4,
-      "fitness": 0.37,
-      "rule_th": "MUE-X Gen#4: POC_PULLBACK | Dynamic ATR SL (~750 จุด) / TP >= 750 จุด (±150 จุด + OBI >= 0.18)"
+      "fitness": 0.92,
+      "rule_th": "MUE-X Gen#4: MEAN_REVERSION | Dynamic ATR SL (~688 จุด) / TP >= 750 จุด (±150 จุด + OBI >= 0.18)"
+    },
+    "DOUBLE_ZONE": {
+      "mode": "POC_PULLBACK",
+      "sl_points": 733,
+      "tp_points": 750,
+      "tol_points": 150,
+      "obi_min": 0.18,
+      "generation": 4,
+      "fitness": 0.33,
+      "rule_th": "MUE-X Gen#4: POC_PULLBACK | Dynamic ATR SL (~733 จุด) / TP >= 750 จุด (±150 จุด + OBI >= 0.18)"
     }
   }
 }

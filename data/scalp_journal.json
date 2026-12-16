@@ -1,10 +1,10 @@
 {
   "wins": 5,
-  "losses": 1,
-  "closed_trades": 6,
-  "open_trades": 1,
-  "net_live_pnl": 39.74,
-  "live_win_rate": 83.3,
+  "losses": 2,
+  "closed_trades": 7,
+  "open_trades": 0,
+  "net_live_pnl": 32.85,
+  "live_win_rate": 71.4,
   "recent_trades": [
     {
       "opened_at_th": "15/12 15:39",
@@ -15,8 +15,9 @@
       "tp": 3712.25,
       "lot_size": 0.01,
       "risk_usd": 10.0,
-      "status": "OPEN",
-      "pnl": 0.0
+      "status": "LOSS",
+      "pnl": -6.89,
+      "closed_at_th": "16/12 10:56"
     },
     {
       "opened_at_th": "14/12 18:14",
