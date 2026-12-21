@@ -1,26 +1,26 @@
 {
-  "generation": 50,
-  "last_evolved_at": "2026-12-21 09:51:54",
+  "generation": 51,
+  "last_evolved_at": "2026-12-21 16:50:45",
   "genes": {
     "D_SHAPED": {
       "mode": "VALLEY_MIGRATION",
-      "sl_points": 741,
+      "sl_points": 764,
       "tp_points": 550,
       "tol_points": 150,
       "obi_min": 0.18,
       "generation": 19,
       "fitness": 0.2,
-      "rule_th": "MUE-X Gen#19: VALLEY_MIGRATION | Dynamic ATR SL (~741 จุด) / TP >= 550 จุด (±150 จุด + OBI >= 0.18)"
+      "rule_th": "MUE-X Gen#19: VALLEY_MIGRATION | Dynamic ATR SL (~764 จุด) / TP >= 550 จุด (±150 จุด + OBI >= 0.18)"
     },
     "B_SHAPED": {
-      "mode": "POC_PULLBACK",
-      "sl_points": 668,
-      "tp_points": 750,
-      "tol_points": 220,
+      "mode": "MEAN_REVERSION",
+      "sl_points": 749,
+      "tp_points": 550,
+      "tol_points": 150,
       "obi_min": 0.18,
-      "generation": 18,
-      "fitness": 0.35,
-      "rule_th": "MUE-X Gen#18: POC_PULLBACK | Dynamic ATR SL (~668 จุด) / TP >= 750 จุด (±220 จุด + OBI >= 0.18)"
+      "generation": 19,
+      "fitness": 0.37,
+      "rule_th": "MUE-X Gen#19: MEAN_REVERSION | Dynamic ATR SL (~749 จุด) / TP >= 550 จุด (±150 จุด + OBI >= 0.18)"
     },
     "P_SHAPED": {
       "mode": "MEAN_REVERSION",
@@ -34,13 +34,13 @@
     },
     "DOUBLE_ZONE": {
       "mode": "POC_PULLBACK",
-      "sl_points": 720,
+      "sl_points": 729,
       "tp_points": 750,
       "tol_points": 150,
       "obi_min": 0.18,
       "generation": 4,
-      "fitness": 0.29,
-      "rule_th": "MUE-X Gen#4: POC_PULLBACK | Dynamic ATR SL (~720 จุด) / TP >= 750 จุด (±150 จุด + OBI >= 0.18)"
+      "fitness": 0.37,
+      "rule_th": "MUE-X Gen#4: POC_PULLBACK | Dynamic ATR SL (~729 จุด) / TP >= 750 จุด (±150 จุด + OBI >= 0.18)"
     }
   }
 }
