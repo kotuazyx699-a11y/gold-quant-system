@@ -1,16 +1,16 @@
 {
-  "generation": 53,
-  "last_evolved_at": "2026-12-22 08:52:01",
+  "generation": 54,
+  "last_evolved_at": "2026-12-22 15:06:37",
   "genes": {
     "D_SHAPED": {
-      "mode": "VALLEY_MIGRATION",
-      "sl_points": 741,
+      "mode": "POC_PULLBACK",
+      "sl_points": 746,
       "tp_points": 550,
-      "tol_points": 150,
+      "tol_points": 220,
       "obi_min": 0.18,
-      "generation": 19,
-      "fitness": 0.2,
-      "rule_th": "MUE-X Gen#19: VALLEY_MIGRATION | Dynamic ATR SL (~741 จุด) / TP >= 550 จุด (±150 จุด + OBI >= 0.18)"
+      "generation": 20,
+      "fitness": 0.29,
+      "rule_th": "MUE-X Gen#20: POC_PULLBACK | Dynamic ATR SL (~746 จุด) / TP >= 550 จุด (±220 จุด + OBI >= 0.18)"
     },
     "B_SHAPED": {
       "mode": "POC_PULLBACK",
@@ -34,13 +34,13 @@
     },
     "DOUBLE_ZONE": {
       "mode": "POC_PULLBACK",
-      "sl_points": 694,
+      "sl_points": 693,
       "tp_points": 750,
       "tol_points": 150,
       "obi_min": 0.18,
       "generation": 4,
       "fitness": 0.33,
-      "rule_th": "MUE-X Gen#4: POC_PULLBACK | Dynamic ATR SL (~694 จุด) / TP >= 750 จุด (±150 จุด + OBI >= 0.18)"
+      "rule_th": "MUE-X Gen#4: POC_PULLBACK | Dynamic ATR SL (~693 จุด) / TP >= 750 จุด (±150 จุด + OBI >= 0.18)"
     }
   }
 }
