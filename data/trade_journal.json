@@ -2,10 +2,22 @@
   "wins": 3,
   "losses": 3,
   "closed_trades": 6,
-  "open_trades": 0,
+  "open_trades": 1,
   "net_live_pnl": 56.24,
   "live_win_rate": 50.0,
   "recent_trades": [
+    {
+      "opened_at_th": "29/12 19:55",
+      "factor": "EMA21_RETEST",
+      "direction": "SHORT",
+      "entry": 3585.06,
+      "sl": 3596.35,
+      "tp": 3560.23,
+      "lot_size": 0.01,
+      "risk_usd": 10.0,
+      "status": "OPEN",
+      "pnl": 0.0
+    },
     {
       "opened_at_th": "25/12 19:44",
       "factor": "EMA21_RETEST",
