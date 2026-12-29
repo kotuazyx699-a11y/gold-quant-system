@@ -1,46 +1,46 @@
 {
-  "generation": 73,
-  "last_evolved_at": "2026-12-29 19:55:50",
+  "generation": 74,
+  "last_evolved_at": "2026-12-30 03:32:26",
   "genes": {
     "D_SHAPED": {
       "mode": "POC_PULLBACK",
-      "sl_points": 700,
+      "sl_points": 683,
       "tp_points": 750,
       "tol_points": 220,
       "obi_min": 0.18,
       "generation": 29,
-      "fitness": 0.46,
-      "rule_th": "MUE-X Gen#29: POC_PULLBACK | Dynamic ATR SL (~700 จุด) / TP >= 750 จุด (±220 จุด + OBI >= 0.18)"
+      "fitness": 0.52,
+      "rule_th": "MUE-X Gen#29: POC_PULLBACK | Dynamic ATR SL (~683 จุด) / TP >= 750 จุด (±220 จุด + OBI >= 0.18)"
     },
     "B_SHAPED": {
       "mode": "MEAN_REVERSION",
-      "sl_points": 667,
+      "sl_points": 674,
       "tp_points": 750,
       "tol_points": 150,
       "obi_min": 0.18,
       "generation": 21,
       "fitness": 0.42,
-      "rule_th": "MUE-X Gen#21: MEAN_REVERSION | Dynamic ATR SL (~667 จุด) / TP >= 750 จุด (±150 จุด + OBI >= 0.18)"
+      "rule_th": "MUE-X Gen#21: MEAN_REVERSION | Dynamic ATR SL (~674 จุด) / TP >= 750 จุด (±150 จุด + OBI >= 0.18)"
     },
     "P_SHAPED": {
       "mode": "MEAN_REVERSION",
-      "sl_points": 633,
+      "sl_points": 639,
       "tp_points": 750,
       "tol_points": 220,
       "obi_min": 0.18,
       "generation": 5,
       "fitness": 0.88,
-      "rule_th": "MUE-X Gen#5: MEAN_REVERSION | Dynamic ATR SL (~633 จุด) / TP >= 750 จุด (±220 จุด + OBI >= 0.18)"
+      "rule_th": "MUE-X Gen#5: MEAN_REVERSION | Dynamic ATR SL (~639 จุด) / TP >= 750 จุด (±220 จุด + OBI >= 0.18)"
     },
     "DOUBLE_ZONE": {
       "mode": "POC_PULLBACK",
-      "sl_points": 669,
+      "sl_points": 665,
       "tp_points": 750,
       "tol_points": 150,
       "obi_min": 0.18,
       "generation": 4,
-      "fitness": 0.33,
-      "rule_th": "MUE-X Gen#4: POC_PULLBACK | Dynamic ATR SL (~669 จุด) / TP >= 750 จุด (±150 จุด + OBI >= 0.18)"
+      "fitness": 0.36,
+      "rule_th": "MUE-X Gen#4: POC_PULLBACK | Dynamic ATR SL (~665 จุด) / TP >= 750 จุด (±150 จุด + OBI >= 0.18)"
     }
   }
 }
