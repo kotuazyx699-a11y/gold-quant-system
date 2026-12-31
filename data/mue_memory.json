@@ -1,6 +1,6 @@
 {
-  "generation": 78,
-  "last_evolved_at": "2026-12-31 05:20:09",
+  "generation": 79,
+  "last_evolved_at": "2026-12-31 09:52:18",
   "genes": {
     "D_SHAPED": {
       "mode": "POC_PULLBACK",
@@ -14,13 +14,13 @@
     },
     "B_SHAPED": {
       "mode": "POC_PULLBACK",
-      "sl_points": 654,
+      "sl_points": 647,
       "tp_points": 550,
       "tol_points": 220,
       "obi_min": 0.18,
       "generation": 22,
-      "fitness": 0.37,
-      "rule_th": "MUE-X Gen#22: POC_PULLBACK | Dynamic ATR SL (~654 จุด) / TP >= 550 จุด (±220 จุด + OBI >= 0.18)"
+      "fitness": 0.42,
+      "rule_th": "MUE-X Gen#22: POC_PULLBACK | Dynamic ATR SL (~647 จุด) / TP >= 550 จุด (±220 จุด + OBI >= 0.18)"
     },
     "P_SHAPED": {
       "mode": "MEAN_REVERSION",
