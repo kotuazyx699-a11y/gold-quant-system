@@ -1,4 +1,13 @@
 {
-  "status": "NONE",
-  "last_update_th": "31/12 16:56"
+  "opened_at_th": "31/12 16:56",
+  "factor": "EMA21_RETEST",
+  "direction": "SHORT",
+  "entry": 3563.23,
+  "sl": 3575.07,
+  "tp": 3537.17,
+  "lot_size": 0.01,
+  "risk_usd": 10.0,
+  "status": "OPEN",
+  "pnl": 0.0,
+  "last_update_th": "01/01 00:36"
 }
