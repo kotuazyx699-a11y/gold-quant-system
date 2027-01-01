@@ -1,6 +1,6 @@
 {
   "version": "14.1",
-  "updated_at": "2027-01-01T10:22:10.286849+07:00",
+  "updated_at": "2027-01-01T18:31:15.754022+07:00",
   "order_flow": {
     "source": "Binance XAUUSDT Perp L2",
     "mid_price": 3575.71,
@@ -36,12 +36,12 @@
     "news_pause": false,
     "spread_pause": false,
     "can_scalp": true,
-    "can_trend": false,
+    "can_trend": true,
     "status": "ACTIVE_READY"
   },
   "mue_evolution": {
-    "generation": 83,
-    "last_evolved_at": "2027-01-01 10:22:23",
+    "generation": 84,
+    "last_evolved_at": "2027-01-01 18:31:31",
     "genes": {
       "D_SHAPED": {
         "mode": "POC_PULLBACK",
@@ -90,9 +90,9 @@
     "bid": 3575.38,
     "ask": 3576.04,
     "feed_source": "Swissquote XAU/USD Spot",
-    "dxy_price": 107.45,
+    "dxy_price": 107.44,
     "us10y_yield": 5.2,
-    "corr_gold_dxy_20d": -0.92,
+    "corr_gold_dxy_20d": -0.91,
     "data_audit": {
       "total_bars": 5200,
       "vault_days": 54.2
@@ -119,16 +119,16 @@
       "tp_dist": 19.52,
       "rr": 2.2,
       "has_edge": true,
-      "in_killzone": false,
-      "session_name": "NO TRADE ZONE (รอ 13:00 น.)",
+      "in_killzone": true,
+      "session_name": "ACTIVE SESSION",
       "lot_size": 0.01,
       "risk_usd": 10.0
     }
   },
   "macro": {
-    "dxy": 107.45,
+    "dxy": 107.44,
     "us10y": 5.2,
-    "gold_dxy_corr": -0.92
+    "gold_dxy_corr": -0.91
   },
   "scalp": {
     "anatomy": {
@@ -958,7 +958,7 @@
   "session_stable_profiles": {
     "engine": "VECTOR_GRID_BOOTSTRAP_MC_V1",
     "status": "OK",
-    "generated_at": "2027-01-01 10:22:10",
+    "generated_at": "2027-01-01 18:31:15",
     "methodology": {
       "sessions_bkk": [
         {
@@ -1140,7 +1140,7 @@
             "mc_iterations": 35714
           }
         ],
-        "runtime_sec": 0.44
+        "runtime_sec": 0.54
       },
       "LONDON": {
         "session": "LONDON",
@@ -1253,7 +1253,7 @@
             "mc_iterations": 2000
           }
         ],
-        "runtime_sec": 0.34
+        "runtime_sec": 0.41
       },
       "NY_OVERLAP": {
         "session": "NY_OVERLAP",
@@ -1366,7 +1366,7 @@
             "mc_iterations": 3846
           }
         ],
-        "runtime_sec": 0.46
+        "runtime_sec": 0.48
       },
       "LATE_NY": {
         "session": "LATE_NY",
@@ -1479,10 +1479,10 @@
             "mc_iterations": 3013
           }
         ],
-        "runtime_sec": 0.39
+        "runtime_sec": 0.46
       }
     },
-    "runtime_sec": 1.72,
+    "runtime_sec": 2.0,
     "vault_bars": 5200,
     "vault_last_bar_utc": "2026-12-31 21:45"
   },
@@ -1504,7 +1504,8 @@
         "lot_size": 0.02,
         "risk_usd": 10.0,
         "status": "OPEN",
-        "pnl": 0.0
+        "pnl": 0.0,
+        "last_update_th": "01/01 18:31"
       },
       {
         "opened_at_th": "28/12 10:36",
@@ -1632,10 +1633,22 @@
     "wins": 5,
     "losses": 4,
     "closed_trades": 9,
-    "open_trades": 0,
+    "open_trades": 1,
     "net_live_pnl": 92.48,
     "live_win_rate": 55.6,
     "recent_trades": [
+      {
+        "opened_at_th": "01/01 18:31",
+        "factor": "EMA21_RETEST",
+        "direction": "SHORT",
+        "entry": 3574.6,
+        "sl": 3583.47,
+        "tp": 3555.08,
+        "lot_size": 0.01,
+        "risk_usd": 10.0,
+        "status": "OPEN",
+        "pnl": 0.0
+      },
       {
         "opened_at_th": "31/12 16:56",
         "factor": "EMA21_RETEST",
@@ -1768,7 +1781,7 @@
       "forecast": "-",
       "previous": "-",
       "is_upcoming": false,
-      "hours_away": 84.9,
+      "hours_away": 93.0,
       "status": "ออกแล้ว"
     },
     {
@@ -1778,7 +1791,7 @@
       "forecast": "-",
       "previous": "-",
       "is_upcoming": false,
-      "hours_away": 32.4,
+      "hours_away": 40.5,
       "status": "ออกแล้ว"
     }
   ]
